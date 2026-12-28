@@ -17,4 +17,4 @@ ticketID: INC0012855
 issue: User came back from leave and had forgotten their password 
 
 resolution: I opened the Active Directory looked up the user using their company allocated username once located. opened authentication tab and sent them a verification code to confirm with me their identity via company chat. once verified i reset their password and sent it to them on the company chat and reminded them to change the temp password after they logged in.
-![Password reset](
+![Password reset](https://github.com/Luzuko07/Helpdesk-portfolio-/blob/5c8b9456e5991f75b6dd8385f990678ba0bcb806/IMG_0144.jpeg)
