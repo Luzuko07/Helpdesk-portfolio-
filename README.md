@@ -24,4 +24,4 @@ TicketID: INC7000004
 Issue: Users VPN disconnected and she couldn’t connect again.
 
 resolution: Connected to the Users Desktop remotely, opened the terminal then ran ipConfig /flushdns. after I restarted the desktop to apply the changes. I requested the users logins, signed in and opened the VPN Client app to reconnect the Users VPN. 
-![VPN Disconnected](
+![VPN Disconnected](https://github.com/Luzuko07/Helpdesk-portfolio-/blob/ea358aa8f8f8c2d296233d402786db6ead714fe7/IMG_0166.jpeg)
