@@ -1,5 +1,5 @@
 # Helpdesk-portfolio-
-# This portfolio demonstrates my Simulated Helpdesk ticket handling records from ServiceDesk Simulator where I earned my First Line Support Tier 1 badge.
+# This portfolio demonstrates my Simulated Helpdesk ticket handling records from ServiceDesk Simulator where i earned my First Line Support Tier 1 badge.
 
 ## ticket samples 
 
