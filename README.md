@@ -39,4 +39,6 @@ Resolution: Connected to User Desktop remotely, opened the control panel. in pro
 TicketID: INC0012860. Issue: One of the staff members is transferring from one department to another
 
 resolution: Opened Directory, search for KPatel(user) removed them from Engineering and added them to IT Infrastructure 
-![Account/permissions](
+![Account/permissions](https://github.com/Luzuko07/Helpdesk-portfolio-/blob/09330fe8c788e0c67e45b72cf22edc48b4eac36b/IMG_0142.jpeg)
+
+
