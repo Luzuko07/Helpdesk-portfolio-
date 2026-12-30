@@ -25,3 +25,11 @@ Issue: Users VPN disconnected and she couldn’t connect again.
 
 resolution: Connected to the Users Desktop remotely, opened the terminal then ran ipConfig /flushdns. after I restarted the desktop to apply the changes. I requested the users logins, signed in and opened the VPN Client app to reconnect the Users VPN. 
 ![VPN Disconnected](https://github.com/Luzuko07/Helpdesk-portfolio-/blob/ea358aa8f8f8c2d296233d402786db6ead714fe7/IMG_0166.jpeg)
+
+### Email Configuration 
+
+ticketID: INC7000000
+Issue: User could not send or receive Emails.
+
+Resolution: Connected to User Desktop remotely, opened the control panel. in programs and features I opened Mail client and clicked repair. once done I confirmed with the User that it works.
+![Email configuration](
