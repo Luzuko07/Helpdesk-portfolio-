@@ -32,4 +32,4 @@ ticketID: INC7000000
 Issue: User could not send or receive Emails.
 
 Resolution: Connected to User Desktop remotely, opened the control panel. in programs and features I opened Mail client and clicked repair. once done I confirmed with the User that it works.
-![Email configuration](
+![Email configuration](https://github.com/Luzuko07/Helpdesk-portfolio-/blob/c29b31540e7ad8b1cb960236c0a7653d263483bd/IMG_0167.jpeg)
